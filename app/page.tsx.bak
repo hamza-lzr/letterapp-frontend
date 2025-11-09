@@ -1,0 +1,7 @@
+"use client";
+
+import LettersDashboard from './components/LettersDashboard';
+
+export default function HomePage() {
+  return <LettersDashboard />;
+}
