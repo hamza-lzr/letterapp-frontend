@@ -5,7 +5,7 @@ import useAuth from '../hooks/useAuth';
 import Link from 'next/link';
 
 export default function RegisterPage() {
-  const { register } = useAuth();
+  const { register, loading, error } = useAuth();
 
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
@@ -21,7 +21,7 @@ export default function RegisterPage() {
 
       <div className="mt-8 sm:mx-auto sm:w-full sm:max-w-md">
         <div className="bg-white py-8 px-4 shadow sm:rounded-lg sm:px-10">
-          <AuthForm isRegister onSubmit={register} />
+          <AuthForm isRegister onSubmit={register} loading={loading} error={error} />
         </div>
       </div>
     </div>
